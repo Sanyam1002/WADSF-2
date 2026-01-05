@@ -1,0 +1,87 @@
+/* External CSS */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffe6ea;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #800000;
+    padding: 15px;
+}
+
+header img {
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    vertical-align: middle;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+.section {
+    padding: 25px;
+}
+
+/* About event highlight */
+.highlight {
+    background-color: #fff3cd;
+    padding: 10px;
+    font-style: italic;
+}
+
+/* Upcoming event boxes */
+.event-container {
+    display: flex;
+    gap: 20px;
+}
+
+.event-box {
+    width: 250px;
+    height: 200px;
+    background-color: #e6f2ff;
+    border: 2px solid #004080;
+    text-align: center;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.event-box:hover {
+    background-color: #cce0ff;
+}
+
+.event-box img {
+    width: 100%;
+    height: 120px;
+}
+
+/* Forms */
+form input {
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #004080;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

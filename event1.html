@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shore Fest</title>
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            text-align: center;
+            color: darkred;
+        }
+
+        h2 {
+            color: maroon;
+        }
+
+        .box {
+            padding: 25px;
+            margin: 25px;
+            border-radius: 15px;
+        }
+
+        .about-box {
+            background-color: #ffc0cb;
+        }
+
+        .activity-box {
+            background-color: #eef6ee;
+        }
+
+        .register-box {
+            background-color: #e6f2ff;
+        }
+
+        .photo-box {
+            border: 2px dashed gray;
+            height: 180px;
+            text-align: center;
+            padding-top: 70px;
+            margin-top: 15px;
+            background-color: white;
+        }
+
+        /* Form layout */
+        .form-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .form-row label {
+            width: 200px;
+            text-align: right;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .form-row input {
+            width: 260px;
+            padding: 6px;
+        }
+    </style>
+
+    <script>
+        function success() {
+            alert("Successfully registered for this event!");
+            form.reset();
+            return false;
+        }
+    </script>
+</head>
+
+<body>
+
+
+<header>
+    <img src="logo.png" alt="College Logo">
+    <nav style="display:inline;">
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+
+<h1>Shore Fest</h1>
+
+<!-- ABOUT EVENT -->
+<div class="box about-box">
+    <h2>About Event</h2>
+
+    <p><b>Venue:</b> GITAM University</p>
+    <p><b>Date:</b> 30-31 January 2026</p>
+    <p><b>Time:</b> 10:00 AM – 10:00 PM</p>
+    <p><b>Organizer:</b> GITAM Student Life</p>
+    <p><b>Point of Contact:</b> 8093488390</p>
+</div>
+
+<!-- ACTIVITIES INCLUDED -->
+<div class="box activity-box">
+    <h2>Activities Included in Event</h2>
+
+    <ul>
+        <li>Technical Workshops</li>
+        <li>Project Expo</li>
+        <li>Quiz Competition</li>
+        <li>Fun Activities & games</li>
+        <li>Dance Party</li>
+        <li>Music Concerts</li>
+        <li>Other Various Type of Competitions</li>
+        <li>Lunch & Dinner Provided</li>
+    </ul>
+
+    <h3>Event Photos</h3>
+    <div class="photo-box">
+        Event photos will be uploaded here & you can download from here
+    </div>
+</div>
+
+<!-- REGISTRATION FORM -->
+<div class="box register-box">
+    <h2>Registration Form for Event</h2>
+
+    <form onsubmit="success(); return false;">
+        <div class="form-row">
+            <label>Student Name:</label>
+            <input type="text" placeholder="Student Name" required>
+        </div>
+
+        <div class="form-row">
+            <label>Registration Number:</label>
+            <input type="text" placeholder="Student Registration Number" required>
+        </div>
+
+        <div class="form-row">
+            <label>Contact Number:</label>
+            <input type="tel" placeholder="Contact Number" required>
+        </div>
+
+        <div class="form-row">
+            <label>College Email ID:</label>
+            <input type="email" placeholder="College Email" required>
+        </div>
+
+        <div class="form-row">
+            <label></label>
+            <button type="submit">Register</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

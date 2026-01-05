@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Login</title>
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        h1 {
+            text-align: center;
+            color: darkred;
+        }
+
+        .center-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: calc(100vh - 100px);
+        }
+
+        .login-box {
+            background-color: #fff3cd;
+            padding: 30px 40px;
+            border-radius: 15px;
+            width: 400px;
+        }
+
+        .form-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .form-row label {
+            width: 140px;
+            text-align: right;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .form-row input {
+            width: 220px;
+            padding: 6px;
+        }
+
+        .link-text {
+            text-align: center;
+            margin-top: 15px;
+        }
+    </style>
+
+    <script>
+        function loginUser(form) {
+            alert("Login successful!");
+            form.reset();
+            return false;
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png">
+    <nav style="display:inline;">
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<h1>User Login</h1>
+
+<div class="center-container">
+    <div class="login-box">
+        <form onsubmit="return loginUser(this);">
+
+            <div class="form-row">
+                <label>Username:</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-row">
+                <label>Password:</label>
+                <input type="password" required>
+            </div>
+
+            <div class="form-row">
+                <label></label>
+                <button type="submit">Login</button>
+            </div>
+        </form>
+
+        <div class="link-text">
+            Not registered?
+            <a href="register.html">Create an account</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
